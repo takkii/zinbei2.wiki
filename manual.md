@@ -3,12 +3,28 @@
 ※ 履歴
 
 ```markdown
-・ homebrew版zinbei2などを削除しました。
-・ Vectorの登録を解除しました。
+# 履歴
+・ homebrew版zinbei2など関連ツールを削除しました。
+ ∟ UNIX環境、ARM版を使っていないため調整できません。
+
+・ Vectorでzinbei2などの登録を解除しました。
+ ∟ シェアウェア登録を解除しました。GitHubにまとめます。
 ```
 
 #### zinbei2をOSS化しました。
 
-> 使い手によって、zinbeiと選択肢が増えました。
+> 未来の番号を表示されますが、構成は何年か前のままです。
 
-※ zinbei2はGitHubPackagesのみでパッケージを登録します。
+> zinbeiを書き換えていき機械学習などを利用し、
+
+> zinbei2が次世代型になる更新はこれから少しずつしていきます。
+
+### 仕様
+
+```markdown
+・ zinbei2はGitHubPackagesのみでパッケージを登録します。
+
+...etc
+```
+
+2023/03/10、更新。
